@@ -1,0 +1,64 @@
+# Core Dependencies for JARVIS AI - Low RAM Optimized
+# Target: <4GB RAM usage on 8GB system
+
+# =============================================
+# AI Brain (LLM)
+# =============================================
+ollama>=0.1.0
+
+# Environment variables from .env file
+python-dotenv>=1.0.0
+
+# =============================================
+# Internet/Web
+# =============================================
+requests>=2.31.0
+
+# =============================================
+# Screen Control
+# =============================================
+pyautogui>=0.9.54
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# =============================================
+# Voice Interface
+# =============================================
+# Core STT library (required)
+SpeechRecognition>=3.10.0
+
+# Audio backend for microphone
+pyaudio>=0.2.14
+
+# Core TTS (offline, lightweight)
+pyttsx3>=2.90
+
+# Optional: Better offline STT (500MB-1.5GB model download)
+# Uncomment if you want better speech recognition
+# openai-whisper>=20231117
+
+# =============================================
+# System Control
+# =============================================
+psutil>=5.9.6
+
+# =============================================
+# Utilities
+# =============================================
+colorama>=0.4.6
+PyYAML>=6.0.1
+
+# =============================================
+# Optional: Document Processing (from existing Jarvis)
+# =============================================
+# Uncomment if you want document search capabilities
+# PyPDF2>=3.0.1
+# python-docx>=1.1.0
+# pandas>=2.1.0
+
+# =============================================
+# Optional: RAG/Embeddings (from existing Jarvis)
+# =============================================
+# Uncomment if you want document intelligence features
+# chromadb>=0.4.18
+# sentence-transformers>=2.2.2
